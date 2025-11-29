@@ -168,9 +168,9 @@ This project is licensed under the MIT License. See the `LICENSE` file for more 
 
 ---
 
-**Developed by:** SUBHRAT AGARWAL
+**Developed by:** SONAKSHI SINGH
 -
-Email-    subhratagarwal1234@gmail.com
+Email-    singhsonakshi2320@gmail.com
 -
 Feel free to reach out for collaboration or queries!  
 
